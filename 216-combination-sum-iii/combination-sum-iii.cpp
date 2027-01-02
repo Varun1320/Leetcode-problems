@@ -4,7 +4,6 @@ public:
     vector<vector<int>>ans;
     void rec(int i,int& k,int n)
     {
-        cout<<"index - > "<<i<<"value : "<<nums[i]<<endl;
         if(path.size()==k)
         {
             if(n==0){
